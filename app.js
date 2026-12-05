@@ -57,6 +57,23 @@ const projectData = {
     ],
     stack: ["React", "Vite", "Supabase", "Resend", "Vercel"]
   },
+  "rose-of-sharon": {
+    title: "Rose of Sharon Kids Montessori",
+    client: "Rose of Sharon Kids Montessori",
+    category: "Company",
+    year: "2026",
+    image: "assets/images/rose-of-sharon-montessori.jpg",
+    liveUrl: "https://roseofsharonkidsmontesorri.com/",
+    blurb: "A welcoming school platform from Crèche to JHS 3, featuring online admissions, Montessori program info, and instant WhatsApp support.",
+    summary: "A modern institutional website built for Rose of Sharon Kids Montessori, showcasing their safe, disciplined learning environment from Crèche through JHS 3. Designed to guide parents smoothly from discovering the Montessori curriculum to submitting an admission application or chatting directly via WhatsApp.",
+    features: [
+      "Academic year admissions portal and online application flow",
+      "Dedicated sections for About Montessori, Admissions, Careers, and Contact",
+      "Direct WhatsApp parent enquiry integration",
+      "Mobile-responsive layout tailored for parents and prospective families"
+    ],
+    stack: ["HTML5", "CSS3", "JavaScript", "Responsive UI", "WhatsApp Integration"]
+  },
   craftconnect: {
     title: "CraftConnect",
     client: "CraftConnect Ghana",
